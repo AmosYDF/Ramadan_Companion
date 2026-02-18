@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ramadan Companion</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="glass-card">
+        <header>
+            <h1>Ramadan Companion</h1>
+            <p id="current-date" class="date-text"></p>
+        </header>
+
+        <div class="next-prayer-hero">
+            <span class="label">Next Prayer</span>
+            <h2 id="next-prayer-name">Loading...</h2>
+        </div>
+
+        <section class="section">
+            <h3>Prayer Timings</h3>
+            <ul class="prayer-list" id="prayer-list">
+                </ul>
+        </section>
+
+        <section class="section">
+            <h3>Fasting Tracker</h3>
+            <div class="tracker-input">
+                <input type="number" id="day-number" placeholder="Day (1-30)">
+                <button onclick="logFast()" class="btn-primary">Log Fast</button>
+            </div>
+            <ul id="fast-history" class="history-list"></ul>
+        </section>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
